@@ -1,0 +1,472 @@
+{
+  "colaboradores": [
+    {
+      "nome": "Jean",
+      "jornada": "08:00 as 12:00 - 13:30 as 17:54",
+      "fim_semana": "x",
+      "regra": "sem plantão"
+    },
+    {
+      "nome": "Hugo",
+      "jornada": "08:30 as 12:00 - 13:30 as 18:24",
+      "fim_semana": "x",
+      "regra": "sexta"
+    },
+    {
+      "nome": "Leonardo",
+      "jornada": "09:00 as 13:30 - 15:00 as 18:54",
+      "fim_semana": "x",
+      "regra": "sexta"
+    },
+    {
+      "nome": "Ana",
+      "jornada": "08:30 as 13:30 - 15:30 as 18:24",
+      "fim_semana": "08:00 as 12:30 - 14:00 as 17:54",
+      "regra": "terça"
+    },
+    {
+      "nome": "Felipe",
+      "jornada": "09:00 as 13:30 - 15:00 as 18:54",
+      "fim_semana": "08:00 as 11:30 - 13:00 as 17:54",
+      "regra": "sexta"
+    }
+  ],
+  "plantoes": [
+    {
+      "data": "2026-12-20",
+      "p1": "Hugo",
+      "p2": null
+    },
+    {
+      "data": "2026-12-27",
+      "p1": "Leonardo",
+      "p2": null
+    },
+    {
+      "data": "2027-01-03",
+      "p1": "Ana",
+      "p2": null
+    },
+    {
+      "data": "2027-01-10",
+      "p1": "Hugo",
+      "p2": null
+    },
+    {
+      "data": "2027-01-17",
+      "p1": "Leonardo",
+      "p2": null
+    },
+    {
+      "data": "2027-01-24",
+      "p1": "Felipe",
+      "p2": null
+    },
+    {
+      "data": "2027-01-31",
+      "p1": "Ana",
+      "p2": null
+    },
+    {
+      "data": "2027-02-07",
+      "p1": "Hugo",
+      "p2": null
+    },
+    {
+      "data": "2027-02-14",
+      "p1": "Leonardo",
+      "p2": null
+    },
+    {
+      "data": "2027-02-21",
+      "p1": "Felipe",
+      "p2": null
+    },
+    {
+      "data": "2027-02-28",
+      "p1": "Ana",
+      "p2": null
+    },
+    {
+      "data": "2027-03-07",
+      "p1": "Hugo",
+      "p2": null
+    },
+    {
+      "data": "2027-03-14",
+      "p1": "Leonardo",
+      "p2": null
+    },
+    {
+      "data": "2027-03-21",
+      "p1": "Felipe",
+      "p2": null
+    },
+    {
+      "data": "2027-03-28",
+      "p1": "Ana",
+      "p2": null
+    },
+    {
+      "data": "2027-04-04",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-04-11",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-04-18",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-04-25",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-05-02",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-05-09",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-05-16",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-05-23",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-05-30",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-06-06",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-06-13",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-06-20",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-06-27",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-07-04",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-07-11",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-07-18",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-07-25",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-08-01",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-08-08",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-08-15",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-08-22",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-08-29",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-09-05",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-09-12",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-09-19",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-09-26",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-10-03",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-10-10",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-10-17",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-10-24",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-10-31",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-11-07",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-11-14",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-11-21",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-11-28",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-12-05",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-12-12",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-12-19",
+      "p1": null,
+      "p2": null
+    },
+    {
+      "data": "2027-12-26",
+      "p1": null,
+      "p2": null
+    }
+  ],
+  "feriados": [
+    {
+      "data": "2027-01-01",
+      "pessoa": "Ana",
+      "nome": "Ano novo"
+    },
+    {
+      "data": "2027-03-26",
+      "pessoa": null,
+      "nome": "Paixão de Cristo"
+    },
+    {
+      "data": "2027-04-21",
+      "pessoa": null,
+      "nome": "Tiradentes"
+    },
+    {
+      "data": "2027-05-01",
+      "pessoa": null,
+      "nome": "Dia do Trabalho"
+    },
+    {
+      "data": "2027-09-07",
+      "pessoa": null,
+      "nome": "Independência do Brasil"
+    },
+    {
+      "data": "2027-10-12",
+      "pessoa": null,
+      "nome": "Nossa Senhora Aparecida"
+    },
+    {
+      "data": "2027-11-02",
+      "pessoa": null,
+      "nome": "Finados"
+    },
+    {
+      "data": "2027-11-15",
+      "pessoa": null,
+      "nome": "Proclamação da República"
+    },
+    {
+      "data": "2027-11-20",
+      "pessoa": null,
+      "nome": "Dia da Consciência Negra"
+    },
+    {
+      "data": "2027-12-25",
+      "pessoa": null,
+      "nome": "Natal"
+    },
+    {
+      "data": "2026-12-25",
+      "pessoa": "Hugo",
+      "nome": "Natal"
+    }
+  ],
+  "csc": [
+    {
+      "data": "2026-11-01",
+      "nome": "Plantonista CSC 01"
+    },
+    {
+      "data": "2026-11-02",
+      "nome": "Plantonista CSC 02"
+    },
+    {
+      "data": "2026-11-08",
+      "nome": "Plantonista CSC 03"
+    },
+    {
+      "data": "2026-11-15",
+      "nome": "Plantonista CSC 04"
+    },
+    {
+      "data": "2026-11-20",
+      "nome": "Plantonista CSC 05"
+    },
+    {
+      "data": "2026-11-22",
+      "nome": "Plantonista CSC 06"
+    },
+    {
+      "data": "2026-11-29",
+      "nome": "Plantonista CSC 07"
+    },
+    {
+      "data": "2026-12-06",
+      "nome": "Plantonista CSC 08"
+    },
+    {
+      "data": "2026-12-13",
+      "nome": "Plantonista CSC 09"
+    },
+    {
+      "data": "2026-12-20",
+      "nome": "Plantonista CSC 10"
+    },
+    {
+      "data": "2026-12-25",
+      "nome": "Plantonista CSC 11"
+    },
+    {
+      "data": "2026-12-27",
+      "nome": "Plantonista CSC 12"
+    },
+    {
+      "data": "2027-01-01",
+      "nome": "Plantonista CSC 13"
+    }
+  ],
+  "rodizios": [
+    {
+      "semana": "14/12 A 18/12",
+      "telegram1": "Leonardo",
+      "portabilidade": "Hugo",
+      "telegram2": "Felipe",
+      "redmine": "Ana"
+    },
+    {
+      "semana": "21/12 A 25/12",
+      "telegram1": "Hugo",
+      "portabilidade": "Leonardo",
+      "telegram2": "Ana",
+      "redmine": "Felipe"
+    },
+    {
+      "semana": "28/12 A 01/01",
+      "telegram1": "Felipe",
+      "portabilidade": "Ana",
+      "telegram2": "Leonardo",
+      "redmine": "Hugo"
+    },
+    {
+      "semana": "04/01 A 08/01",
+      "telegram1": "Ana",
+      "portabilidade": "Felipe",
+      "telegram2": "Hugo",
+      "redmine": "Leonardo"
+    }
+  ],
+  "funcoes": [
+    {
+      "nome": "Cargo",
+      "descricao": "Responsável por atender clientes, ligações na fila e chats via Converx, realiza os atendimentos atribuidos ao cargo."
+    },
+    {
+      "nome": "Redmine",
+      "descricao": "Responsável por registrar e acompanhar os escalonamentos direcionados via REDMINE, irá realizar remoções, trocas de titularidade, revisão de clientes e garantir o controle dos prazos (sem incluir portabilidade)."
+    },
+    {
+      "nome": "Portabilidade",
+      "descricao": "Responsável por solicitar, acompanhar, atualizar e monitorar processos de portabilidade (entrantes e saintes)."
+    },
+    {
+      "nome": "Analise",
+      "descricao": "Revisa atendimentos em análise e em resolução (mantém pendente se precisar de contato, acompanha SLA e libera as atividades resolvidas), faz a revisão da TAB-16.01."
+    },
+    {
+      "nome": "Telegram",
+      "descricao": "Responsável por responder os técnicos, esclarecer dúvidas e dar suporte direto aos escalonamentos do Telegram."
+    }
+  ],
+  "ferias": [],
+  "folgas": [],
+  "historico": []
+}
