@@ -14,11 +14,12 @@ export default defineConfig(({ mode }) => {
     if (role !== 'anon') throw Error('Use somente uma chave pública publishable ou anon.')
   }
   return {
+    base: mode === 'pages' ? '/N2/' : '/',
     build: {
       rollupOptions: {
         output: {
           manualChunks(id) {
-            if (id.includes('/node_modules/@supabase/')) return 'supabase'
+            if (key && id.includes('/node_modules/@supabase/')) return 'supabase'
           },
         },
       },

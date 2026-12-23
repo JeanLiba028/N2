@@ -79,6 +79,14 @@ A escala histórica é somente para consulta após a importação. O log guarda 
 
 ## 6. Publicar
 
+### GitHub Pages
+
+Em **Settings → Pages → Build and deployment → Source**, escolha **GitHub Actions**. O fluxo em `.github/workflows/pages.yml` testa o projeto, compila com `npm run build:pages` e publica somente `dist/` em [Gestão N2](https://jeanliba028.github.io/N2/). O caminho base é `/N2/`.
+
+Sem variáveis, essa publicação usa exclusivamente `importacao/exemplo.json` em demonstração de leitura. Para habilitar a autenticação real, cadastre `VITE_SUPABASE_URL` e `VITE_SUPABASE_PUBLISHABLE_KEY` em **Settings → Secrets and variables → Actions → Variables**. Inclua `https://jeanliba028.github.io/N2/` nos redirecionamentos do Supabase e use esse endereço como Site URL se for o site principal. Execute **Actions → Publicar Gestão N2 → Run workflow** depois de alterar as variáveis. Cada push na main também inicia a publicação.
+
+### Outras hospedagens
+
 1. Execute `npm test` e `npm run build` com as variáveis públicas configuradas. Confira a versão de produção com `npm run preview`. Adicione sua URL às URLs permitidas para testar a recuperação.
 2. Para publicação estática, envie apenas o conteúdo de `dist/` para a raiz do domínio HTTPS. No Netlify, por exemplo, use o envio manual da pasta `dist`. Se a hospedagem estiver ligada ao repositório privado, use Node 22.12 ou superior, comando `npm run build`, saída `dist` e as duas variáveis públicas nas configurações de build.
 3. Atualize **Site URL** para a URL principal publicada e inclua cada endereço HTTPS em **Redirect URLs**. Em cada site adicional, compile com o mesmo par URL/chave. Um novo build é necessário sempre que essas variáveis mudarem.

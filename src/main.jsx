@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react'
 import { createRoot } from 'react-dom/client'
 import { CalendarRange, LogOut, Upload, Menu, X, CalendarDays } from 'lucide-react'
-import { client, local, load, check, message, demoUser } from './backend'
+import { client, local, preview, load, check, message, demoUser } from './backend'
 import { today, dateBR } from './domain'
 import { View, pages } from './views'
 import { Form, Import } from './forms'
@@ -211,9 +211,9 @@ function Workspace({ user }) {
           </nav>
           <div className="account">
             <span className={'status ' + (live ? 'live' : '')}>
-              {local ? 'Modo local' : live ? 'Ao vivo' : 'Reconectando'}
+              {preview ? 'Demonstração' : local ? 'Modo local' : live ? 'Ao vivo' : 'Reconectando'}
             </span>
-            {!local && (
+            {client && (
               <button
                 title={profile.email + ' · ' + profile.papel + ' · Sair'}
                 aria-label="Sair"
@@ -269,7 +269,7 @@ function Workspace({ user }) {
   )
 }
 function App() {
-  const [user, setUser] = useState(local ? demoUser : client ? undefined : null)
+  const [user, setUser] = useState(local || preview ? demoUser : client ? undefined : null)
   const [reset, setReset] = useState(recovery)
   useEffect(() => {
     if (!client) return
@@ -280,7 +280,7 @@ function App() {
     })
     return () => data.subscription.unsubscribe()
   }, [])
-  if (user === undefined) return null
+  if (user === undefined) return <main className="login">Carregando…</main>
   if (!user || reset) return <Auth reset={reset && !!user} onDone={() => setReset(false)} />
   return <Workspace key={user.id} user={user} />
 }

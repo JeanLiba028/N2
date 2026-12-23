@@ -4,8 +4,9 @@ import { tables } from './domain'
 const url = import.meta.env.VITE_SUPABASE_URL
 const key = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY
 export const local = import.meta.env.DEV && !url && !key
+export const preview = import.meta.env.MODE === 'pages' && !url && !key
 export const client = url && key ? createClient(url, key) : null
-export const demoUser = { id: 'demo', nome: 'Demonstração', papel: 'administrador', ativo: true }
+export const demoUser = { id: 'demo', nome: 'Demonstração', papel: preview ? 'visualizador' : 'administrador', ativo: true }
 export function check(result) {
   if (result.error) throw result.error
   return result.data
@@ -41,14 +42,21 @@ async function readTable(table) {
     if (page.length < 500) return rows
   }
 }
+function withIds(seed) {
+  return Object.fromEntries(tables.map((t) => [t, seed[t].map((r, i) => ({ ...r, id: t + i }))]))
+}
+
 export async function load(userId) {
+  if (preview) {
+    const example = (await import('../importacao/exemplo.json')).default
+    return { profile: demoUser, data: withIds(example) }
+  }
   if (import.meta.env.DEV && local) {
     const files = import.meta.glob('../importacao/*.json')
     const readSeed = files['../importacao/planilha.json'] ?? files['../importacao/exemplo.json']
     const seed = (await readSeed()).default
     const data =
-      JSON.parse(localStorage.getItem('n2-preview') || 'null') ||
-      Object.fromEntries(tables.map((t) => [t, seed[t].map((r, i) => ({ ...r, id: t + i }))]))
+      JSON.parse(localStorage.getItem('n2-preview') || 'null') || withIds(seed)
     return { profile: demoUser, data }
   }
   const profile = check(await client.from('perfis').select('*').eq('id', userId).single())
