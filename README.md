@@ -81,7 +81,7 @@ A escala histórica é somente para consulta após a importação. O log guarda 
 
 ### GitHub Pages
 
-Em **Settings → Pages → Build and deployment → Source**, escolha **GitHub Actions**. O fluxo em `.github/workflows/pages.yml` testa o projeto, compila com `npm run build:pages` e publica somente `dist/` em [Gestão N2](https://jeanliba028.github.io/N2/). O caminho base é `/N2/`.
+Para evitar uma segunda publicação automática da raiz, o proprietário pode escolher **GitHub Actions** em **Settings → Pages → Build and deployment → Source**. Enquanto a origem for a branch, o fluxo aguarda a publicação padrão terminar antes de enviar o site compilado. O fluxo em `.github/workflows/pages.yml` testa o projeto, compila com `npm run build:pages` e publica somente `dist/` em [Gestão N2](https://jeanliba028.github.io/N2/). O caminho base é `/N2/`.
 
 Sem variáveis, essa publicação usa exclusivamente `importacao/exemplo.json` em demonstração de leitura. Para habilitar a autenticação real, cadastre `VITE_SUPABASE_URL` e `VITE_SUPABASE_PUBLISHABLE_KEY` em **Settings → Secrets and variables → Actions → Variables**. Inclua `https://jeanliba028.github.io/N2/` nos redirecionamentos do Supabase e use esse endereço como Site URL se for o site principal. Execute **Actions → Publicar Gestão N2 → Run workflow** depois de alterar as variáveis. Cada push na main também inicia a publicação.
 

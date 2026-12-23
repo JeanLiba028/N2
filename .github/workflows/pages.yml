@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
 
 concurrency:
   group: pages
@@ -27,6 +28,22 @@ jobs:
         env:
           VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
           VITE_SUPABASE_PUBLISHABLE_KEY: ${{ vars.VITE_SUPABASE_PUBLISHABLE_KEY }}
+      - name: Aguardar publicação automática da branch, se estiver habilitada
+        if: github.event_name == 'push'
+        timeout-minutes: 10
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Enquanto a origem do Pages for a branch, o GitHub também publica a raiz.
+          # Finalize o deploy do Vite por último para preservar os arquivos compilados.
+          endpoint="repos/$GITHUB_REPOSITORY/actions/runs?head_sha=$GITHUB_SHA&event=dynamic"
+          while true; do
+            pending=$(gh api "$endpoint" --jq '[.workflow_runs[] | select(.path == "dynamic/pages/pages-build-deployment" and .status != "completed")] | length')
+            if [ "$pending" = 0 ]; then
+              break
+            fi
+            sleep 5
+          done
       - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
